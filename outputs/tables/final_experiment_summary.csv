@@ -1,0 +1,12 @@
+Experiment,MAE,RMSE,Runtime_sec,Purpose
+Default XGBoost,292.37,415.88,0.52,Baseline forecasting model
+Tuned XGBoost,287.34,408.53,0.63,Optimized forecasting model
+Azure Scalability 10k,759.85,1322.32,2.69,Cloud scalability analysis
+Azure Scalability 20k,556.17,1002.47,3.41,Cloud scalability analysis
+Azure Scalability 35k,313.56,439.92,4.6,Cloud scalability analysis
+Azure Scalability 45k,298.32,424.74,5.36,Cloud scalability analysis
+Local Runtime,288.42,419.89,4.38,Local environment evaluation
+Azure Runtime,298.32,424.74,5.36,Azure cloud evaluation
+Extreme Weather - Cold,314.66,,,Robustness analysis
+Extreme Weather - Normal,245.79,,,Robustness analysis
+Extreme Weather - Hot,363.43,,,Robustness analysis

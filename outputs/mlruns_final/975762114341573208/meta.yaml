@@ -1,0 +1,8 @@
+artifact_location: file:///c:/Users/hp/Desktop/weather_demand_project/outputs/mlruns_final/975762114341573208
+creation_time: 1778095404393
+experiment_id: '975762114341573208'
+last_update_time: 1778095404393
+lifecycle_stage: active
+name: weather_demand_prediction_final
+trace_location: null
+workspace: default

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/hp/Desktop/weather_demand_project/outputs/mlruns_final/975762114341573208/e001faef8a9b47bf8c5db97950867583/artifacts
+end_time: 1778095684629
+entry_point_name: ''
+experiment_id: '975762114341573208'
+lifecycle_stage: active
+run_id: e001faef8a9b47bf8c5db97950867583
+run_name: Final_XGBoost_Run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778095684475
+status: 3
+tags: []
+user_id: hp

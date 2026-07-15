@@ -1,0 +1,2 @@
+n_estimators,max_depth,learning_rate,subsample,colsample_bytree,min_child_weight,gamma
+599,7,0.05361080791746795,0.6882991084263588,0.9996303719745209,9,1.3064257656392155

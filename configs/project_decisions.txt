@@ -1,0 +1,8 @@
+Working mode: local development first, cloud deployment later
+Cloud platform chosen: Azure
+Reason: free trial credit, easier VM setup, enough for student project
+Notebook role: EDA and experiments
+Script role: reproducible pipeline
+Initial tool stack: pandas, numpy, scikit-learn, matplotlib, jupyter, pyarrow
+Advanced tools to add later: xgboost, optuna, shap
+Optional tools for big-data scalability: dask or polars, mlflow

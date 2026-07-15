@@ -1,0 +1,3 @@
+Environment,Dataset_Size,MAE,RMSE,Total_Runtime_sec
+Local Machine,45000,288.42,419.89,4.38
+Azure VM,45000,298.32,424.74,5.36
